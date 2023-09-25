@@ -1,0 +1,1 @@
+Ce texte est voué à disparaître
